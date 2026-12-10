@@ -1,0 +1,17 @@
+# Configurações locais do Apache NetBeans
+nbproject/private/
+
+# Pastas de compilação e distribuição geradas automaticamente
+build/
+dist/
+
+# Arquivos compilados e temporários Java
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
